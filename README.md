@@ -58,6 +58,8 @@
     <p>22. React redux toolkit sample -<a href="https://github.com/sherksiva/react-redux-toolkit-counter" title="Github repo for counter toolkit react-redux">Github</a> - <a href="https://react-redux-toolkit-counter-sample-loc2yr9kl.vercel.app/" title="Toolkit sample page">Demo</a></p>
     <p>23. React Theme <a href="https://github.com/sherksiva/react-theme-templete" title="Github theme provider">Github</a> - <a href="https://react-theme-templete-sample.vercel.app/" title="Demo page">Demo</a></p>
     <br />
+    <h4>OpenSpec Project</h4>
+    <p>1. Hospital Activities - <a href="https://github.com/sherksiva/openSpec_sample_hospital_administration" target="-blank">Openspec React Project Sample</a>       </p>
     <h4>NODE DEMO</h4>
     <br />
     <p>1.  Node Js with swagger - <a href="https://nodejsswaggerrsprepov02-86b218bnx-sherksivas-projects.vercel.app/" target="_blank" >NodeJs swagger with versal (Demo)</a>.</p>
